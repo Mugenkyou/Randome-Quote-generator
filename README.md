@@ -1,0 +1,8 @@
+# Random Quote Generator
+
+A simple web-based Random Quote Generator built using **HTML**, **CSS**, and **JavaScript**. It generates random quotes every time you click a button, making it perfect for inspiration or fun!
+
+## Live Demo  
+[Check it out here!](https://mugenkyou.github.io/Randome-Quote-generator/)
+
+
